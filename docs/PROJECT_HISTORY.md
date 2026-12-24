@@ -45,6 +45,12 @@ The public-facing tree now uses:
 - GitHub Actions for lint and tests;
 - explicit code-license and data-usage terms.
 
-The original root README is preserved verbatim in
-[`archive/ACADEMIC_README.md`](archive/ACADEMIC_README.md). Its relative links reflect
-its former position at the repository root and are retained for historical fidelity.
+## Archived documents
+
+The [project archive](archive/README.md) collects the
+[original README](archive/ACADEMIC_README.md), early visualization proposals,
+and notes on a resolved ClickHouse networking issue. The README retains its
+original relative links, which assume it sits at the repository root.
+
+The [academic backup](#preserved-academic-submission) preserves the full set of
+development notes and setup instructions in their original locations.

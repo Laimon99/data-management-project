@@ -26,5 +26,9 @@ Service-specific CLI and schema documentation is co-located under `services/`. F
 PDFs are indexed in [`deliverables/`](../deliverables/), and generated evidence is
 indexed in [`artifacts/`](../artifacts/).
 
-Historical course requirements, pitches, drafts, and the original README remain under
-`requirements/`, `dump/`, and `archive/`; they are context, not current project status.
+## Historical materials
+
+The [course requirements](requirements/EXAM_REQUIREMENTS.md) and
+[project pitch](requirements/PROF_PITCH.md) describe the original assignment.
+The [project archive](archive/README.md) contains the academic README and
+development notes.

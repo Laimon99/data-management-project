@@ -29,7 +29,9 @@ end-to-end — **geo is a first-class access pattern**, not an afterthought.
 
 ### 1.2 Research questions driving the workload
 
-From `pitch/PROF_PITCH.md` and `pitch/DATA_VISUALIZATION_PROJECT_IDEA.md`:
+The [project pitch](requirements/PROF_PITCH.md) and
+[early visualization proposals](archive/development-notes/data-visualization-ideas.md)
+informed these questions.
 
 1. How consistent are ratings across platforms? *(distribution of pairwise gaps)*
 2. Which restaurants show the highest disagreement? *(rank by rating spread)*
