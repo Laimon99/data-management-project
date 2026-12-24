@@ -6,17 +6,36 @@
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-This University of Milan-Bicocca project builds an end-to-end pipeline for studying
-how restaurant ratings differ across three online platforms in the Milan area. It
-covers acquisition, raw storage, schema transformation, entity resolution, data
-integration, quality assessment, analytical serving, and eleven research questions.
+**How much does a restaurant's rating depend on the platform you use?**
+
+We compared restaurant ratings across Google, Tripadvisor, and TheFork in the Milan
+area. Our reproducible data pipeline combined **19,691 source records into 10,054
+unique restaurants** by matching listings for the same venue across platforms.
+
+The analysis addresses 11 research questions covering rating consistency, platform
+differences, popularity, geography, cuisine, and pricing.
 
 [Final report](deliverables/reports/data-management-project-report.pdf) ·
 [Presentation](deliverables/presentations/data-management-project-presentation.pdf) ·
 [Results](docs/RESULTS.md) ·
 [Reproduction guide](REPRODUCTION_OF_PROJECT.md)
 
-![Software architecture](artifacts/diagrams/software-architecture-preview.png)
+## Key findings
+
+| Finding | Result |
+|---|---|
+| Cross-platform consistency | Among 4,070 restaurants rated on at least two platforms, **65.1%** had a gap of half a star or less between their highest and lowest ratings. |
+| Closest agreement | Google and TheFork had the smallest median absolute difference at **0.2 stars** across 886 restaurants. |
+| Google vs. Tripadvisor | Google ratings averaged **0.35 stars higher** than Tripadvisor ratings across 3,913 restaurants rated on both platforms. |
+| Large discrepancies | Even with 100 or more reviews on each platform, **at least 15 restaurants** scored more than one star higher on Google than on Tripadvisor. |
+| Location | Restaurants within 1 km of Milan's Duomo averaged **about 0.2 stars lower** than those 2–4 km away. |
+
+*These results describe the 2026 Milan-area dataset. Each comparison uses only
+restaurants rated on the relevant platforms, with ratings on a common five-star scale.*
+
+![Median rating gaps were 0.2 stars for Google and TheFork and 0.4 stars for each pair involving Tripadvisor.](assets/research_questions/q01_3.png)
+
+[Explore all 11 research questions and results →](docs/RESULTS.md)
 
 ## Project at a glance
 
@@ -31,6 +50,8 @@ integration, quality assessment, analytical serving, and eleven research questio
 | Verification | 475 automated tests; Ruff lint/format checks in GitHub Actions |
 
 ## Architecture
+
+![Software architecture](artifacts/diagrams/software-architecture-preview.png)
 
 The pipeline is organized into independently testable stages:
 
@@ -47,20 +68,6 @@ The pipeline is organized into independently testable stages:
 The editable architecture model is in [`diagrams/`](diagrams/); generated renders are
 in [`artifacts/diagrams/`](artifacts/diagrams/). The detailed design is documented in
 [`docs/PIPELINE.md`](docs/PIPELINE.md).
-
-## Main findings
-
-- Google and TheFork ratings agree more closely; Tripadvisor is systematically lower
-  in the matched comparisons.
-- Sparse review counts increase rating volatility rather than the mean rating itself.
-- Data completeness decreases with distance from central Milan, while the tourist core
-  is rated about 0.2 stars lower than the 2–4 km belt.
-- Multi-platform presence is strongly associated with popularity, but only weakly with
-  rating level.
-- Photo volume follows review activity far more than restaurant rating.
-
-See [`docs/RESULTS.md`](docs/RESULTS.md) for all Q1–Q11 conclusions, metrics, caveats,
-and links to the generated evidence.
 
 ## Quick start
 
