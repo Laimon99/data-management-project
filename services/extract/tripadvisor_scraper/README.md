@@ -15,7 +15,7 @@
    - [Multi-Browser Chromium Detection](#multi-browser-chromium-detection)
    - [Checkpoint & Resume System](#checkpoint--resume-system)
 4. [Data Schema](#data-schema)
-5. [Post-Processing: Geocoding (see the branch: tripadvsior-geocoding-enrichment)](#post-processing-geocoding)
+5. [Post-Processing: Geocoding (transform stage)](#post-processing-geocoding-transform-stage)
 6. [Installation & Setup](#installation--setup)
 7. [Usage Guide](#usage-guide)
 8. [Output Files & Structure](#output-files--structure)
